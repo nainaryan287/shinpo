@@ -1,0 +1,12 @@
+{
+  "name": "shinpo",
+  "private": true,
+  "description": "Static site \u2014 no build step. devDependency only for the optional integration test.",
+  "scripts": {
+    "test": "node tests/unit.mjs && node tests/integration.mjs"
+  },
+  "devDependencies": {
+    "jsdom": "^26.0.0"
+  },
+  "type": "module"
+}
